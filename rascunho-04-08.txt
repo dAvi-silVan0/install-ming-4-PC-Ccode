@@ -1,0 +1,42 @@
+debian é bom;
+mint é balanceado;
+ubuntu é muito ruim;
+
+
+fontes da aula: 'c/c++ compile run';   'c/c++';    'c/c++ extension pack';  'c/c++ themes'; 'cmake tools';
+live server e prettier;
+
+
+
+#include <stdio.h>
+
+int main()  {
+    //variaveis
+    char nome[20];
+    char sobrenome[30];
+    int ano_atual = 2025;
+    int ano_nasc, idade;
+    
+    //nome
+    printf("\n Digite o seu nome: ");
+    scanf("%s", &nome);
+    
+    //sobrenome
+    printf("\n Digite o seu sobrenome: ");
+    scanf("%s", &sobrenome);
+    
+    //idade
+    printf("\n Digite seu ano de nascimento: ");
+    scanf("%d", &ano_nasc);
+    
+    //process
+    idade = ano_atual - ano_nasc;
+    
+    //saidadsdd
+    printf("\n Olá %s", nome);
+    printf("\n Certo, seu nome é %s %s", nome, sobrenome);
+    printf("\n Você tem %d anos", idade);
+    
+
+    return 0;
+}
